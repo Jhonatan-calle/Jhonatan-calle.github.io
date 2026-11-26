@@ -348,7 +348,7 @@
       "/* cv-data.js — contenido del CV (puesto en la UNI)\n" +
       "   Generado desde la página el " +
       new Date().toLocaleString("es-AR") +
-      "\n   Reemplazá con este archivo el cv-uni/cv-data.js del repo. */\n\n";
+      "\n   Reemplazá con este archivo el cv-data.js de esta variante. */\n\n";
     var text = header + "window.CV_DATA = " + JSON.stringify(data, null, 2) + ";\n";
 
     var blob = new Blob([text], { type: "text/javascript;charset=utf-8" });
