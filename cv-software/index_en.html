@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV · Jhonatan Calle — Software Engineer</title>
+    <meta name="description" content="Résumé of Jhonatan Calle focused on software engineering roles." />
+    <link rel="stylesheet" href="cv.css" />
+  </head>
+  <body>
+    <!-- Working toolbar: not printed -->
+    <div class="toolbar no-print" role="toolbar" aria-label="CV tools">
+      <span class="toolbar-title">CV · Software Engineer</span>
+
+      <button id="btnEdit" class="btn" type="button">Edit</button>
+      <button id="btnPdf" class="btn btn-primary" type="button">Download PDF</button>
+
+      <span class="toolbar-sep" aria-hidden="true"></span>
+
+      <button id="btnDownload" class="btn btn-ghost" type="button" title="Download cv-data-en.js with the changes made on this page">
+        Save data
+      </button>
+      <button id="btnImport" class="btn btn-ghost" type="button" title="Load a cv-data-en.js from disk">
+        Import
+      </button>
+      <button id="btnReset" class="btn btn-ghost" type="button" title="Go back to the repository's cv-data-en.js">
+        Restore
+      </button>
+
+      <input id="fileInput" type="file" accept=".js,.json,text/javascript,application/json" hidden />
+
+      <span id="status" class="status" role="status" aria-live="polite"></span>
+    </div>
+
+    <!-- The A4 sheet. cv.js builds all its content from cv-data-en.js -->
+    <main id="cv" class="sheet" aria-label="Résumé"></main>
+
+    <p class="hint no-print">
+      <strong>Download PDF</strong> opens the print dialog: choose <strong>Save as PDF</strong>.
+      Text can be edited on the page and is saved in this browser; <strong>Save data</strong> writes it back to the repo.
+    </p>
+
+    <script src="cv-data-en.js"></script>
+    <script src="cv.js"></script>
+  </body>
+</html>
